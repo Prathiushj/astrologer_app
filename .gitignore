@@ -1,0 +1,22 @@
+#Secret Keys and Environment
+
+.env
+
+#Python Virtual Environment
+
+venv
+.venv
+pycache
+
+#Streamlit Cache files
+
+.streamlit/
+/tmp
+
+#RAG/ChromaDB Vector Store (Usually too large and should be rebuilt)
+
+vectorstore/
+
+#Large/Private Uploaded Files
+
+*.pdf

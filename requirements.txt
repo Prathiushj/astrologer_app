@@ -1,0 +1,7 @@
+streamlit
+langchain-text-splitters
+langchain-chroma
+langchain-openai
+python-dotenv
+tiktoken
+PyPDF2
